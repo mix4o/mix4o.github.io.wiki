@@ -1,1 +1,1 @@
-Welcome to the mix4o.github.io wiki!
+* [実験室](../mix4oの実験室)
