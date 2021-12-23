@@ -64,3 +64,4 @@
 * [豊かなくらしに寄与する光　2　光と植物－植物工場](https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu3/toushin/attach/1333537.htm)
 * [LEDの明るさと単位](http://www.my-craft.jp/html/aboutled/led_akarusa.html)
 * [植物育成の最低照度「光補償点」とは？一覧と測り方、応用方法](http://goldsimplicity.com/teien/2016/11/08/light_compensation_point/)
+* [​植物用LEDについて](https://www.ms-system.me/%E6%A4%8D%E7%89%A9%E7%94%A8led%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
