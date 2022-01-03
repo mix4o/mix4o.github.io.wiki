@@ -60,20 +60,20 @@
 * もっとも、それは太陽光と比較するからであって、サンセベリアに限っていえば、[光放射の作用](https://www2.panasonic.biz/ls/lighting/plam/knowledge/pdf/0309.pdf)によれば必要なPPFDは15～30程度である。照射距離15cmでこの基準に引っかかるのは[Zredurney_3ヘッド](植物育成LED：Zredurney_3ヘッド)1本と、おそらく[GreensinDoor_20w省エネ](植物育成LED：GreensinDoor_20w省エネ)1本、すなわち電源がUSBのものだけで、100V電源系はほぼ引っかからないと考えてよい。
 * この結果を踏まえて、どの植物をどう育成するか（できるか）を考えてもらえれば幸いである。
 
-|名称|電源|形状|5cm|10cm|15cm|30cm|45cm|90cm|
-| --| --| --| --| --| --| --| --| --|
-|[一般的なE26口金LED照明](一般的なE26口金LED照明)|100V|E26口金|-|35.7|12.7|7.3|3.7|
-|[Zredurney_3ヘッド](植物育成LED：Zredurney_3ヘッド)1本|USB|棒状・クリップ| | | 22.7| | | |
-|[Esbaybulbs_450LED クリップ式](植物育成LED：Esbaybulbs_450LED_クリップ式)1本|100V |棒状・クリップ | | | 96| | | |
-|[GreensinDoor_20w省エネ](植物育成LED：GreensinDoor_20w省エネ)1本|USB|棒状・ラック搭載 | |68.9| | | | |
-|[Derlights_192LED](植物育成LED：Derlights_192LED)1本|100V |棒状・ラック搭載 | | | 55.6| | | |
-| [highydroLED_224LED](植物育成LED：highydroLED_224LED)1本|100V(3P)|棒状・ラック搭載 | | | 60.8| | | |
-|[highydroLED_900個LED](植物育成LED：highydroLED_900個LED)1本|100V(3P)|棒状・ラック搭載 | |190.9| |77.8 | | |
-| [MORSEN LED植物育成ライト 80W相当 暖色](植物育成LED：MORSEN_LED植物育成ライト_80W_暖色)|100V |E26口金 | | | 220.2| | | |
-| [MORSEN LED植物育成ライト 80W相当 白色](植物育成LED：MORSEN_LED植物育成ライト_80W_白色)|100V |E26口金 | | | 386.8| | | |
-| [MORSEN LED植物育成ライト 80W相当 赤色](植物育成LED：MORSEN_LED植物育成ライト_80W_赤色)|100V |E26口金 | | | 409.5| | | |
-| [BARREL_ツクヨミ](植物育成LED：BARREL_ツクヨミ)反射板なし|100V |E26口金 | | | 382.1| | | |
-| [ZSHONORLIGH_20W_e26](植物育成LED：ZSHONORLIGH_20W_e26)|100V |E26口金 | | | 未測定| | | |
+|名称|電源|形状|スペクトル|5cm|10cm|15cm|30cm|45cm|90cm|
+| --| --| --| --| --| --| --| --| --| --|
+|[一般的なE26口金LED照明](一般的なE26口金LED照明)|100V|E26口金||-|35.7|12.7|7.3|3.7|
+|[Zredurney_3ヘッド](植物育成LED：Zredurney_3ヘッド)1本|USB|棒状・クリップ|| | | 22.7| | | |
+|[Esbaybulbs_450LED クリップ式](植物育成LED：Esbaybulbs_450LED_クリップ式)1本|100V |棒状・クリップ || | | 96| | | |
+|[GreensinDoor_20w省エネ](植物育成LED：GreensinDoor_20w省エネ)1本|USB|棒状・ラック搭載 || |68.9| | | | |
+|[Derlights_192LED](植物育成LED：Derlights_192LED)1本|100V |棒状・ラック搭載 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/147955454-fcb07fdc-d63a-4af1-8d93-9e9bfd6272fe.png)| | | 55.6| | | |
+| [highydroLED_224LED](植物育成LED：highydroLED_224LED)1本|100V(3P)|棒状・ラック搭載 || | | 60.8| | | |
+|[highydroLED_900個LED](植物育成LED：highydroLED_900個LED)1本|100V(3P)|棒状・ラック搭載 || |190.9| |77.8 | | |
+| [MORSEN LED植物育成ライト 80W相当 暖色](植物育成LED：MORSEN_LED植物育成ライト_80W_暖色)||100V |E26口金 | | | 220.2| | | |
+| [MORSEN LED植物育成ライト 80W相当 白色](植物育成LED：MORSEN_LED植物育成ライト_80W_白色)||100V |E26口金 | | | 386.8| | | |
+| [MORSEN LED植物育成ライト 80W相当 赤色](植物育成LED：MORSEN_LED植物育成ライト_80W_赤色)||100V |E26口金 | | | 409.5| | | |
+| [BARREL_ツクヨミ](植物育成LED：BARREL_ツクヨミ)反射板なし|100V |E26口金 || | | 382.1| | | |
+| [ZSHONORLIGH_20W_e26](植物育成LED：ZSHONORLIGH_20W_e26)|100V |E26口金 || | | 未測定| | | |
 
 ## 参考
 * [光の単位 - 光合成の森](http://www.photosynthesis.jp/light.html)
