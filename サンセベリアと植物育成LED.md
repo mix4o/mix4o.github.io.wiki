@@ -69,9 +69,9 @@
 |[Derlights_192LED](植物育成LED：Derlights_192LED)1本|100V |棒状・ラック搭載 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/147955454-fcb07fdc-d63a-4af1-8d93-9e9bfd6272fe.png)| | | 55.6| | | |
 | [highydroLED_224LED](植物育成LED：highydroLED_224LED)1本|100V(3P)|棒状・ラック搭載 || | | 60.8| | | |
 |[highydroLED_900個LED](植物育成LED：highydroLED_900個LED)1本|100V(3P)|棒状・ラック搭載 || |190.9| |77.8 | | |
-| [MORSEN LED植物育成ライト 80W相当 暖色](植物育成LED：MORSEN_LED植物育成ライト_80W_暖色)|100V |E26口金 || | | 220.2| | | |
-| [MORSEN LED植物育成ライト 80W相当 白色](植物育成LED：MORSEN_LED植物育成ライト_80W_白色)|100V |E26口金 || | | 386.8| | | |
-| [MORSEN LED植物育成ライト 80W相当 赤色](植物育成LED：MORSEN_LED植物育成ライト_80W_赤色)|100V |E26口金 || | | 409.5| | | |
+| [MORSEN LED植物育成ライト 80W相当 暖色](植物育成LED：MORSEN_LED植物育成ライト_80W_暖色)|100V |E26口金 || | | 233.1| | | |
+| [MORSEN LED植物育成ライト 80W相当 白色](植物育成LED：MORSEN_LED植物育成ライト_80W_白色)|100V |E26口金 || | | 398.2| | | |
+| [MORSEN LED植物育成ライト 80W相当 赤色](植物育成LED：MORSEN_LED植物育成ライト_80W_赤色)|100V |E26口金 || | | 370| | | |
 | [BARREL_ツクヨミ](植物育成LED：BARREL_ツクヨミ)反射板なし|100V |E26口金 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/147956078-d3557ee8-8399-4e91-a4c5-fb595e1822cc.png)| | | 382.1| | | |
 | [ZSHONORLIGH_20W_e26](植物育成LED：ZSHONORLIGH_20W_e26)|100V |E26口金 || | | 未測定| | | |
 
