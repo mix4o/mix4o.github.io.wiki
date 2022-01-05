@@ -71,8 +71,8 @@
 |[GreensinDoor_20w省エネ](植物育成LED：GreensinDoor_20w省エネ)2本|USB|棒状・ラック搭載 || |68.9| | | | |
 |[Derlights_192LED](植物育成LED：Derlights_192LED)1本|100V |棒状・ラック搭載 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/147955454-fcb07fdc-d63a-4af1-8d93-9e9bfd6272fe.png)| | | 55.6| | | |
 | [highydroLED_224LED](植物育成LED：highydroLED_224LED)1本|100V(3P)|棒状・ラック搭載 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148234142-bd0d4085-3000-4c42-88a0-a8ae45c457e2.png)| | | 60.8| | | |
-|[highydroLED_900個LED](植物育成LED：highydroLED_900個LED)1本|100V(3P)|棒状・ラック搭載 || |190.9|143.5|77.8 |46 | |
-| [ZSHONORLIGH_20W_e26](植物育成LED：ZSHONORLIGH_20W_e26)|100V |E26口金 || | | 179|59.1 | | |
+|[highydroLED_900個LED](植物育成LED：highydroLED_900個LED)1本|100V(3P)|棒状・ラック搭載 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148236956-3f3c2cc8-f05c-4241-8404-5afc280529cb.png)| |190.9|143.5|77.8 |46 | |
+| [ZSHONORLIGH_20W_e26](植物育成LED：ZSHONORLIGH_20W_e26)|100V |E26口金 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148238993-ac65e787-862b-4523-9a7a-3e525ea00ce4.png)| | | 179|59.1 | | |
 | [MORSEN LED植物育成ライト 80W相当 白色](植物育成LED：MORSEN_LED植物育成ライト_80W_白色)|100V |E26口金 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148066745-75e7c596-34c0-4132-9b34-b2dd04831121.png)| | | 233.1| | | |
 | [MORSEN LED植物育成ライト 80W相当 赤色](植物育成LED：MORSEN_LED植物育成ライト_80W_赤色)|100V |E26口金 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148063202-0dbb8d61-d42d-4541-9942-a2a955b64832.png)| | | 370| | | |
 | [MORSEN LED植物育成ライト 80W相当 暖色](植物育成LED：MORSEN_LED植物育成ライト_80W_暖色)|100V |E26口金 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148066506-590373cd-7ba6-4f2b-94b8-ea72bcb26dcd.png)| | | 398.2| | | |
