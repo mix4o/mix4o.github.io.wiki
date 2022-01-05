@@ -56,8 +56,10 @@
   * 入荷時期
 ## 植物育成LED測定データ
 * 以下は我が家で[セコニック社 分光色彩照度計 スペクトロマスターC-7000](https://www.sekonic.co.jp/product/meter/c_7000/c_7000.html)を用いて測定した結果である。
-* 同じ照射距離であれば一般的なE26口金LED照明に劣る植物育成LEDはない。しかし、冬快晴時の太陽光の1150、ガラス越しの793、冬曇天の206という数値と比較すると、棒状1本では冬曇天のPPFDにさえ届かず、E26口金形状ライトの真下でさえガラス越しのPPFDの半分程度にしかならない（ツクヨミは反射板なしでの比較）。
+  * なお、PPFD値は光源直下の測定値であり、光源直下でない場合PPFD値は下がる。参考までに反射板なしツクヨミで光源との角度が約45度の場合、2/3程度のPPFD値となった。
+* 同じ照射距離であれば一般的なE26口金LED照明に劣る植物育成LEDはない。しかし、冬快晴時の太陽光の1150、ガラス越しの793、冬曇天の206という数値と比較すると、棒状LED1本では冬曇天のPPFDにさえ届かず、E26口金形状ライトの真下でさえガラス越し太陽のPPFDの半分程度にしかならない（ツクヨミは反射板なしでの比較）。
 * もっとも、それは太陽光と比較するからであって、サンセベリアに限っていえば、[光放射の作用](https://www2.panasonic.biz/ls/lighting/plam/knowledge/pdf/0309.pdf)によれば必要なPPFDは15～30程度である。照射距離15cmでこの基準に引っかかるのは[Zredurney_3ヘッド](植物育成LED：Zredurney_3ヘッド)1本と、おそらく[GreensinDoor_20w省エネ](植物育成LED：GreensinDoor_20w省エネ)1本、すなわち電源がUSBのものだけで、100V電源系はほぼ引っかからないと考えてよい。
+  * 一般的なサボテン・多肉植物はPPFDとして70以上は必要とされるので、棒状であればhighydroLED_900個LED1本がかろうじてその基準を満たし、成長を考えるのであればE26口金型の植物育成LEDを使用することが望ましい。
 * この結果を踏まえて、どの植物をどう育成するか（できるか）を考えてもらえれば幸いである。
 
 |名称|電源|形状|スペクトル|5cm|10cm|15cm|30cm|45cm|90cm|
@@ -69,9 +71,9 @@
 |[Derlights_192LED](植物育成LED：Derlights_192LED)1本|100V |棒状・ラック搭載 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/147955454-fcb07fdc-d63a-4af1-8d93-9e9bfd6272fe.png)| | | 55.6| | | |
 | [highydroLED_224LED](植物育成LED：highydroLED_224LED)1本|100V(3P)|棒状・ラック搭載 || | | 60.8| | | |
 |[highydroLED_900個LED](植物育成LED：highydroLED_900個LED)1本|100V(3P)|棒状・ラック搭載 || |190.9| |77.8 | | |
-| [MORSEN LED植物育成ライト 80W相当 暖色](植物育成LED：MORSEN_LED植物育成ライト_80W_暖色)|100V |E26口金 || | | 398.2| | | |
-| [MORSEN LED植物育成ライト 80W相当 白色](植物育成LED：MORSEN_LED植物育成ライト_80W_白色)|100V |E26口金 || | | 233.1| | | |
-| [MORSEN LED植物育成ライト 80W相当 赤色](植物育成LED：MORSEN_LED植物育成ライト_80W_赤色)|100V |E26口金 || | | 370| | | |
+| [MORSEN LED植物育成ライト 80W相当 暖色](植物育成LED：MORSEN_LED植物育成ライト_80W_暖色)|100V |E26口金 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148066506-590373cd-7ba6-4f2b-94b8-ea72bcb26dcd.png)| | | 398.2| | | |
+| [MORSEN LED植物育成ライト 80W相当 白色](植物育成LED：MORSEN_LED植物育成ライト_80W_白色)|100V |E26口金 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148066745-75e7c596-34c0-4132-9b34-b2dd04831121.png)| | | 233.1| | | |
+| [MORSEN LED植物育成ライト 80W相当 赤色](植物育成LED：MORSEN_LED植物育成ライト_80W_赤色)|100V |E26口金 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148063202-0dbb8d61-d42d-4541-9942-a2a955b64832.png)| | | 370| | | |
 | [BARREL_ツクヨミ](植物育成LED：BARREL_ツクヨミ)反射板なし|100V |E26口金 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/147956078-d3557ee8-8399-4e91-a4c5-fb595e1822cc.png)| | | 382.1| | | |
 | [ZSHONORLIGH_20W_e26](植物育成LED：ZSHONORLIGH_20W_e26)|100V |E26口金 || | | 未測定| | | |
 
