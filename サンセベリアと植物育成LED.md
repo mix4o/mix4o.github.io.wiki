@@ -76,7 +76,7 @@
 | [MORSEN LED植物育成ライト 80W相当 白色](植物育成LED：MORSEN_LED植物育成ライト_80W_白色)|100V |E26口金 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148066745-75e7c596-34c0-4132-9b34-b2dd04831121.png)| | | 233.1| | | |
 | [MORSEN LED植物育成ライト 80W相当 赤色](植物育成LED：MORSEN_LED植物育成ライト_80W_赤色)|100V |E26口金 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148063202-0dbb8d61-d42d-4541-9942-a2a955b64832.png)| | | 370| | | |
 | [BARREL_ツクヨミ](植物育成LED：BARREL_ツクヨミ)反射板なし|100V |E26口金 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/147956078-d3557ee8-8399-4e91-a4c5-fb595e1822cc.png)| | | 382.1| | | |
-| [ZSHONORLIGH_20W_e26](植物育成LED：ZSHONORLIGH_20W_e26)|100V |E26口金 || | | 未測定| | | |
+| [ZSHONORLIGH_20W_e26](植物育成LED：ZSHONORLIGH_20W_e26)|100V |E26口金 || | | 179|59.1 | | |
 
 ## 参考
 * [光の単位 - 光合成の森](http://www.photosynthesis.jp/light.html)
