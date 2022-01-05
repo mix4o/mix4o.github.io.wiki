@@ -70,7 +70,7 @@
 |[Esbaybulbs_450LED クリップ式](植物育成LED：Esbaybulbs_450LED_クリップ式)1本|100V |棒状・クリップ || | | 96| | | |
 |[GreensinDoor_20w省エネ](植物育成LED：GreensinDoor_20w省エネ)2本|USB|棒状・ラック搭載 || |68.9| | | | |
 |[Derlights_192LED](植物育成LED：Derlights_192LED)1本|100V |棒状・ラック搭載 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/147955454-fcb07fdc-d63a-4af1-8d93-9e9bfd6272fe.png)| | | 55.6| | | |
-| [highydroLED_224LED](植物育成LED：highydroLED_224LED)1本|100V(3P)|棒状・ラック搭載 || | | 60.8| | | |
+| [highydroLED_224LED](植物育成LED：highydroLED_224LED)1本|100V(3P)|棒状・ラック搭載 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148234142-bd0d4085-3000-4c42-88a0-a8ae45c457e2.png)| | | 60.8| | | |
 |[highydroLED_900個LED](植物育成LED：highydroLED_900個LED)1本|100V(3P)|棒状・ラック搭載 || |190.9|143.5|77.8 |46 | |
 | [ZSHONORLIGH_20W_e26](植物育成LED：ZSHONORLIGH_20W_e26)|100V |E26口金 || | | 179|59.1 | | |
 | [MORSEN LED植物育成ライト 80W相当 白色](植物育成LED：MORSEN_LED植物育成ライト_80W_白色)|100V |E26口金 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148066745-75e7c596-34c0-4132-9b34-b2dd04831121.png)| | | 233.1| | | |
