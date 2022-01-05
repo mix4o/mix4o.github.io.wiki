@@ -65,10 +65,10 @@
 
 |名称|電源|形状|スペクトル|5cm|10cm|15cm|30cm|45cm|90cm|
 | --| --| --| --| --| --| --| --| --| --|
-|[一般的なE26口金LED照明](一般的なE26口金LED照明)|100V|E26口金||-|35.7|12.7|7.3|3.7|
-|[Zredurney_3ヘッド](植物育成LED：Zredurney_3ヘッド)1本|USB|棒状・クリップ|| | | 22.7| | | |
-|[Esbaybulbs_450LED クリップ式](植物育成LED：Esbaybulbs_450LED_クリップ式)1本|100V |棒状・クリップ || | | 96| | | |
-|[GreensinDoor_20w省エネ](植物育成LED：GreensinDoor_20w省エネ)2本|USB|棒状・ラック搭載 || |68.9| | | | |
+|[一般的なE26口金LED照明](一般的なE26口金LED照明)|100V|E26口金|![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148247369-3abbf235-20b1-441d-81ee-9da6a13536d9.png)|-|35.7|12.7|7.3|3.7|
+|[Zredurney_3ヘッド](植物育成LED：Zredurney_3ヘッド)1本|USB|棒状・クリップ|![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148247048-7c4feb14-322e-4b17-a848-65d64666844e.png)| | | 22.7| | | |
+|[Esbaybulbs_450LED クリップ式](植物育成LED：Esbaybulbs_450LED_クリップ式)1本|100V |棒状・クリップ |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148246695-9459d8dd-2cba-42ad-bac9-a102a6d5f5d8.png)| | | 96| | | |
+|[GreensinDoor_20w省エネ](植物育成LED：GreensinDoor_20w省エネ)2本|USB|棒状・ラック搭載 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148246179-8aa405ac-fc20-4ccd-8097-fc36d1cdf3cc.png)| |68.9| | | | |
 |[Derlights_192LED](植物育成LED：Derlights_192LED)1本|100V |棒状・ラック搭載 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/147955454-fcb07fdc-d63a-4af1-8d93-9e9bfd6272fe.png)| | | 55.6| | | |
 | [highydroLED_224LED](植物育成LED：highydroLED_224LED)1本|100V(3P)|棒状・ラック搭載 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148234142-bd0d4085-3000-4c42-88a0-a8ae45c457e2.png)| | | 60.8| | | |
 |[highydroLED_900個LED](植物育成LED：highydroLED_900個LED)1本|100V(3P)|棒状・ラック搭載 |![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148236956-3f3c2cc8-f05c-4241-8404-5afc280529cb.png)| |190.9|143.5|77.8 |46 | |
