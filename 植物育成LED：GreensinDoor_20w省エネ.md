@@ -2,6 +2,9 @@
 ## 基本情報
 * [Amazonのページ](https://www.amazon.co.jp/gp/product/B08P1S79SS/)
 ## 測定データ(隣接2本。最高光度)
+### スペクトル
+![signed_SpectralDistribution](https://user-images.githubusercontent.com/11614295/148246179-8aa405ac-fc20-4ccd-8097-fc36d1cdf3cc.png)
+### PPFD
 | 人工照明からの距離 | 照度(lx) | PPFD( umolm⁻²s⁻¹) | 補足 |
 | --| --| --| --|
 | 10cm | 5250 | 68.9 | |
